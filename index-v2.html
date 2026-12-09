@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md Zahid — Doctoral Researcher, AI &amp; Software Testing | Online CV</title>
+<meta name="description" content="Md Zahid, Doctoral Researcher at LUT University, Finland. AI & software testing, automated bug repair, Playwright and test automation. Online CV.">
+<style>
+  :root{
+    --navy:#0f2a44; --navy2:#163a5c; --accent:#0b6e4f; --accent2:#0b5fff;
+    --text:#1c2530; --muted:#5a6673; --line:#e2e7ec; --bg:#f4f6f8; --card:#ffffff;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.6}
+  a{color:var(--accent2)}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 22px}
+  /* Hero */
+  header.hero{background:var(--navy);color:#fff;padding:52px 0 40px}
+  .hero-inner{display:flex;gap:28px;align-items:center}
+  .photo{width:160px;height:160px;border-radius:50%;object-fit:cover;object-position:center 18%;border:4px solid #fff;flex-shrink:0}
+  @media (max-width:600px){ .hero-inner{flex-direction:column;align-items:flex-start} .photo{width:128px;height:128px} }
+  header.hero h1{font-size:2.6rem;line-height:1.1;margin:0 0 6px;letter-spacing:-.5px}
+  header.hero .role{font-size:1.25rem;color:#cfe0ef;margin:0 0 14px}
+  .badge{display:inline-block;background:var(--accent);color:#fff;font-weight:600;font-size:.85rem;padding:5px 12px;border-radius:999px;margin:0 0 18px}
+  .hero p.lead{max-width:760px;color:#dbe7f2;margin:0 0 20px}
+  .actions{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{display:inline-block;padding:10px 18px;border-radius:6px;text-decoration:none;font-weight:600;font-size:.95rem}
+  .btn-light{background:#fff;color:var(--navy)}
+  .btn-outline{border:1px solid #8fb0cc;color:#fff}
+  .btn-dark{background:var(--navy);color:#fff}
+  .contact-line{margin-top:20px;color:#b9cddd;font-size:.95rem}
+  .contact-line a{color:#fff;margin-right:16px}
+  /* Nav */
+  nav{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:10}
+  nav .wrap{display:flex;flex-wrap:wrap;gap:4px 20px;padding-top:10px;padding-bottom:10px}
+  nav a{text-decoration:none;color:var(--text);font-weight:600;font-size:.95rem}
+  nav a:hover{color:var(--accent2)}
+  /* Layout */
+  .layout{max-width:860px;margin:0 auto;padding:36px 22px 48px}
+  main{min-width:0}
+  section{margin-bottom:36px}
+  h2{font-size:1.35rem;margin:0 0 4px;color:var(--navy);letter-spacing:-.2px}
+  .section-note{color:var(--muted);margin:0 0 16px;font-size:.95rem}
+  h3{margin:18px 0 2px;font-size:1.08rem}
+  .meta{color:var(--muted);margin:0 0 8px;font-size:.95rem}
+  ul{margin:8px 0;padding-left:22px}
+  li{margin-bottom:4px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:12px 0}
+  .card h3{margin-top:0}
+  .card h3 a{text-decoration:none;color:var(--navy)}
+  .card h3 a:hover{color:var(--accent2)}
+  .job{border-left:3px solid var(--navy);padding:2px 0 2px 16px;margin:20px 0}
+  .job h3{margin-top:0}
+  .tagrow{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0;padding:0;list-style:none}
+  .tagrow li{background:#eef3f8;border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:.82rem;margin:0}
+  /* Sidebar */
+  aside .card{position:sticky;top:64px}
+  aside h2{font-size:1.1rem}
+  aside dl{margin:0}
+  aside dt{font-weight:700;margin-top:12px}
+  aside dd{margin:0;color:var(--muted)}
+  .skillgroup{margin:14px 0}
+  .skillgroup h3{font-size:.95rem;margin:0 0 6px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;padding:0;list-style:none;margin:0}
+  .tags li{background:#eef3f8;border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:.85rem;margin:0}
+  .award{background:#f0f7f2;border:1px solid #cfe6d8;border-radius:8px;padding:12px 14px;margin-top:14px}
+  footer{background:var(--navy);color:#b9cddd;padding:26px 0 36px}
+  footer a{color:#fff}
+
+  /* Highlights strip */
+  .highlights{background:#fff;border-bottom:1px solid var(--line);padding:22px 0}
+  .highlights .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .highlight strong{display:block;font-size:1.05rem;color:var(--navy)}
+  .highlight span{color:var(--muted);font-size:.92rem}
+  @media (max-width:820px){ .highlights .wrap{grid-template-columns:1fr} }
+  /* Research focus cards */
+  .focus-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .focus-grid .card{margin:0}
+  .focus-grid h3{font-size:1rem}
+  @media (max-width:820px){ .focus-grid{grid-template-columns:1fr} }
+  @media (max-width:820px){
+    .layout{grid-template-columns:1fr}
+    aside .card{position:static}
+    header.hero h1{font-size:2rem}
+  }
+  @media print{
+    body{background:#fff}
+    nav,.actions,.btn{display:none !important}
+    header.hero{background:#fff;color:#000;padding:20px 0}
+    header.hero .role,header.hero p.lead,.contact-line{color:#333}
+    .contact-line a{color:#000}
+    .layout{grid-template-columns:1fr;gap:0}
+    .card{border:1px solid #ccc;break-inside:avoid}
+    footer{display:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-inner">
+    <img class="photo" src="profile.jpg" alt="Md Zahid">
+    <div>
+    <h1>Md Zahid</h1>
+    <p class="role">PhD Researcher | Computer Engineer | AI &amp; Automated Program Repair | Software Engineering</p>
+    <p class="role" style="font-size:1rem">Doctoral Researcher, LUT University, Finland</p>
+    <p class="lead">I am a PhD researcher at LUT University, Finland, passionate about AI, Automated Program Repair, and Software Engineering. Driven by curiosity and innovation, I aim to understand why systems fail and develop intelligent solutions to make them more reliable. I believe in questioning existing approaches, continuous learning, and creating meaningful impact through research and technology.</p>
+    <div class="actions">
+      <a class="btn btn-light" href="mailto:mdhasibulzahid32@gmail.com">Email me</a>
+      <a class="btn btn-outline" href="https://www.linkedin.com/in/md-zahid32">LinkedIn</a>
+      <a class="btn btn-outline" href="https://github.com/xahidian">GitHub</a>
+      <a class="btn btn-outline" href="javascript:window.print()">Save as PDF / Print</a>
+    </div>
+    <p class="contact-line">
+      Turku, Finland &middot;
+      <a href="mailto:mdhasibulzahid32@gmail.com">mdhasibulzahid32@gmail.com</a>
+      <a href="tel:+358417238232">+358 41 723 8232</a>
+    </p>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#research">Research</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+
+<div class="highlights">
+  <div class="wrap">
+    <div class="highlight"><strong>Doctoral Researcher, LUT University</strong><span>AI &amp; Software Testing, since April 2026</span></div>
+    <div class="highlight"><strong>Best Thesis Award 2025</strong><span>Finnish Software Testing Board (FiSTB)</span></div>
+    <div class="highlight"><strong>Master&rsquo;s in IT, &Aring;bo Akademi University</strong><span>September 2023 &mdash; May 2025, Turku</span></div>
+  </div>
+</div>
+
+<div class="wrap layout">
+<main>
+
+<section id="research">
+  <h2>Research focus</h2>
+  <div class="focus-grid">
+    <div class="card">
+      <h3>Automated Program Repair</h3>
+      <p>Understanding why systems fail, and developing intelligent solutions to make them more reliable.</p>
+    </div>
+    <div class="card">
+      <h3>Reasoning techniques</h3>
+      <p>Applying and proposing new ways of reasoning to fix more bugs.</p>
+    </div>
+    <div class="card">
+      <h3>Software testing</h3>
+      <p>Test automation, metamorphic testing, and AI-assisted testing with Playwright and Robot Framework.</p>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <p class="section-note">Most recent first.</p>
+
+  <div class="job">
+    <h3>Doctoral Researcher &mdash; LUT University</h3>
+    <p class="meta">April 2026 &mdash; Present &middot; Finland</p>
+    <ul>
+      <li>Investigating LLM-based Automated Program Repair to improve software reliability.</li>
+      <li>Exploring structured reasoning and its limitations under computational budget constraints.</li>
+      <li>Developing novel AI-driven techniques for fault localization, root-cause diagnosis, and bug repair.</li>
+      <li>Conducting empirical studies to evaluate and advance intelligent software engineering techniques.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3>Master&rsquo;s Thesis Researcher &mdash; &Aring;bo Akademi University</h3>
+    <p class="meta">November 2024 &mdash; May 2025 &middot; Turku, Finland</p>
+    <ul>
+      <li>Thesis: <em>Metamorphic Testing of Web Applications Using Playwright</em>.</li>
+      <li>Built an end-to-end test strategy &mdash; functional, integration and metamorphic testing &mdash; with Playwright test suites and fault detection.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3>Internship Trainee &mdash; RELEX Solutions</h3>
+    <p class="meta">August &mdash; November 2024 &middot; Helsinki Metropolitan Area, Finland</p>
+    <ul>
+      <li>Robot Framework test automation, Node.js, CI/CD and Azure, with Confluence and exploratory testing.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3>IT Support Engineer &mdash; TSR Health Services (Australia) Pty. Ltd.</h3>
+    <p class="meta">October 2021 &mdash; November 2023 &middot; Dhaka, Bangladesh</p>
+    <ul>
+      <li>Exploratory and manual testing, API design and testing with Postman, Jira and Confluence, and client support.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3>Software Engineer &mdash; SILICON SOLUTIONS</h3>
+    <p class="meta">July 2020 &mdash; October 2021 &middot; Bangladesh</p>
+    <ul>
+      <li>Website and e-commerce development and maintenance, UI/UX, SEO, hardware and networking.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3>Software Engineer &mdash; LinkTech IT</h3>
+    <p class="meta">January &mdash; June 2020 &middot; Dhaka, Bangladesh</p>
+    <ul>
+      <li>UI/UX, WordPress, Laravel backend, MySQL.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+
+  <h3>Doctoral studies, AI and Software Testing &mdash; LUT University</h3>
+  <p class="meta">2026 &mdash; Present</p>
+
+  <h3>Master&rsquo;s in Information Technology &mdash; &Aring;bo Akademi University</h3>
+  <p class="meta">September 2023 &mdash; May 2025 &middot; Turku, Finland</p>
+  <p>Thesis: <em>Metamorphic Testing of Web Applications Using Playwright</em>.</p>
+
+
+  <h3>BSc in Computer Science &amp; Engineering &mdash; American International University-Bangladesh</h3>
+  <p class="meta">January 2016 &mdash; May 2020</p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skillgroup">
+    <h3>Testing &amp; QA</h3>
+    <ul class="tags"><li>Playwright</li><li>Robot Framework</li><li>Test automation</li><li>Metamorphic testing</li><li>Exploratory testing</li><li>Manual testing</li><li>API testing &middot; Postman</li></ul>
+  </div>
+  <div class="skillgroup">
+    <h3>Programming &amp; AI</h3>
+    <ul class="tags"><li>Python</li><li>Java</li><li>JavaScript</li><li>Node.js</li><li>AI agents</li><li>LLMs / SLMs</li><li>Machine learning</li><li>Data science &amp; analysis</li></ul>
+  </div>
+  <div class="skillgroup">
+    <h3>Tools &amp; platforms</h3>
+    <ul class="tags"><li>Azure</li><li>CI/CD</li><li>Git</li><li>Jira</li><li>Confluence</li></ul>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>The fastest way to reach me is email.</p>
+  <p>
+    Turku, Finland<br>
+    Email: <a href="mailto:mdhasibulzahid32@gmail.com">mdhasibulzahid32@gmail.com</a><br>
+    Phone: <a href="tel:+358417238232">+358 41 723 8232</a><br>
+    LinkedIn: <a href="https://www.linkedin.com/in/md-zahid32">linkedin.com/in/md-zahid32</a><br>
+    GitHub: <a href="https://github.com/xahidian">github.com/xahidian</a>
+  </p>
+</section>
+
+</main>
+
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 Md Zahid &mdash; Turku, Finland &middot; <a href="https://www.linkedin.com/in/md-zahid32">LinkedIn</a> &middot; <a href="https://github.com/xahidian">GitHub</a> &middot; Last updated December 2026</p>
+  </div>
+</footer>
+</body>
+</html>
